@@ -12,7 +12,7 @@ def km ():
    
 #aqui se hacen condiciones para errores
     if num == "":
-        messagebox.showerror("Error", "Debe ingresar un valor numerico")
+        messagebox.showerror("Error", "Debias ingresar un valor numerico")
         return
     else:
         try:
